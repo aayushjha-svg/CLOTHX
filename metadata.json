@@ -1,0 +1,6 @@
+{
+  "name": "CLOTHX — Virtual Showroom",
+  "description": "An interactive 3D clothing rail showroom for CLOTHX featuring real garment photography, smooth 360-degree inspection, colorway tints, and seamless bag selection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
